@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<meta charset="utf-8"><title>Portrait</title>
+<body style="margin:0;background:#050505;color:#ececec;font:16px Arial;display:grid;place-items:center;height:100vh;text-align:center">
+<p id="m">Page not found.</p>
+<script>
+// typing ".../edit" instead of "?edit" still opens edit mode
+if(/\/edit\/?$/.test(location.pathname)){location.replace(location.pathname.replace(/edit\/?$/,"")+"?edit")}
+else document.getElementById("m").innerHTML='Page not found. <a style="color:#d9ff3f" href="./">Go back</a>';
+</script>
